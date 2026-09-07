@@ -1,2 +1,10 @@
-Voce chegou aqui então estou muito feliz. O que eu faço e desenvolver algumas coisas e projetos diversos, e o diferente e alguns projetos
+# O MUNDO e EU
+
+Você chegou aqui então estou muito feliz. O que eu faço e desenvolver algumas coisas e projetos diversos, e o diferente e alguns projetos
 de arquiteturas para algumas linguagens mais modernas como GO, isso é parte do que sou.. O que você é não sei, mais o que aprendi que o sistema é uma merda, toda parte, eles são sangue sugas eles pagam para destruir você, eles não entendem o progresso igual bitcoin, e depois usam ficam felizes, por isso não contribuo para essa parte, o resto é a mídia que gostado caos da desgraça humana, tudo o que voce assisti e movimentação e lucros de muitos que pagam para destruir os outros, e o pior caso pois não é uma guerra justa, mais uns lixos. humanos
+
+# AS PESSOAS
+Algumas pessoas desejam estar certas, e o comodo e ficar bem com seus pares, na época de faculdade cara foi muito estranho mesmo, acho
+por serem evangélicos ou qualquer outra coisa, acho que existe uma merdalhocidade na cidade, e principalmente aqueles que diante de
+diversas oportunidades são mais convenientes, e assim até na política nos cargos seila, e assim, e o que vejo de muitos da zona sul ou
+ou zona norte classes mais altas, sempre foi assim cara, acho que ficou de forma mais evidente cara por causa de ser de família no top minha tia, eu morei em brasília, e algo que hoje e faz algum tempo, cara e verdade mesmo, não e somente oi, ou qualquer coisa você é cortado de início, uns lixos caras, olha eu falo de pares, você na faculdade os caras também, e algo cara com essas coisas todas o estilo de vida otário ou retardado do luxo, isso cara, olha eu não vê com STEVE JOBS cara, o cara veio do meio operário outros e algo tipo engenheiro, vc percebe que corta muitas babaquices. A cidade aqui é um grupo de panacas gerais, olha quando vai mais afundo e o sistema inteiro pelas escolhas, ou pela  necessidade de ser algo, evangélico, ou contra tipo macumbeiro, olha eu quero viver o básico cara, e desenvolver códigos uns projetos de eletrônica, assim eu fico mais completo.
